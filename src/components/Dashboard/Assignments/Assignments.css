@@ -1,0 +1,11 @@
+/* src/components/Dashboard/Assignments/Assignments.css */
+.assignments-container {
+  padding: 1rem;
+}
+
+.assignments-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+}

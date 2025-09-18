@@ -1,0 +1,11 @@
+/* src/components/Dashboard/Employees/Employees.css */
+.employees-container {
+  padding: 1rem;
+}
+
+.employees-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+}
